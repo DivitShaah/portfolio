@@ -1,0 +1,1 @@
+{"name":"divitshah","private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"gsap":"3.12.7","three":"0.170.0"}}
